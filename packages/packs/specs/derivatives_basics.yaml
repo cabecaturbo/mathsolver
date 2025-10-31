@@ -1,0 +1,12 @@
+pack: derivatives-basics
+version: 0.1.0
+locale: en-IN
+patterns:
+  - id: power-rule
+    regex: "^d\/dx\s*\(x\^([0-9]+)\)$"
+    topic: derivatives
+    steps:
+      - hint: Apply power rule
+        template: "n*x^(n-1)"
+
+

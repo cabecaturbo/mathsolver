@@ -1,0 +1,9 @@
+{
+  "errors": {
+    "RATE_LIMITED": { "code": "RATE_LIMITED", "http": 429, "message": "Too many requests. Try later." },
+    "BAD_REQUEST": { "code": "BAD_REQUEST", "http": 400, "message": "Invalid request." },
+    "SERVER_ERROR": { "code": "SERVER_ERROR", "http": 500, "message": "Unexpected server error." }
+  }
+}
+
+

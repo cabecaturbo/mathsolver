@@ -1,0 +1,12 @@
+pack: factoring
+version: 0.1.0
+locale: en-IN
+patterns:
+  - id: common-factor
+    regex: "^(?:factor )?([0-9]+)x\+([0-9]+)x$"
+    topic: factoring
+    steps:
+      - hint: Factor common term
+        template: "x({a}+{b})"
+
+

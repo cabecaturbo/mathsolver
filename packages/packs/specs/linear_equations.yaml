@@ -1,0 +1,14 @@
+pack: linear-equations
+version: 0.1.0
+locale: en-IN
+patterns:
+  - id: two-step-linear
+    regex: "^(?:solve )?([0-9]+)x[ ]*([+-])[ ]*([0-9]+)[ ]*=[ ]*([0-9]+)$"
+    topic: linear-equations
+    steps:
+      - hint: Isolate variable
+        template: "{a}x = {rhs1}"
+      - hint: Divide both sides
+        template: "x = {rhs2}"
+
+
